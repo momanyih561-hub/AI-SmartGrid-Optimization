@@ -1,1 +1,17 @@
+project_config.py
 
+"""
+AI Smart Grid Optimization
+IEEE PES 2025 Research Project
+
+Author: Hellen Momanyi
+Repository: AI-SmartGrid-Optimization
+
+This file stores project-wide configuration values.
+"""
+
+PROJECT_NAME = "AI Smart Grid Optimization"
+AUTHOR = "Hellen Momanyi"
+COUNTRY = "Kenya"
+RESEARCH_STAGE = "Conference Paper Extension"
+VERSION = "0.1.0"
